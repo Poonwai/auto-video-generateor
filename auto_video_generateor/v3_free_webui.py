@@ -45,6 +45,7 @@ def chat(prompt):
     :param prompt:
     :return:
     """
+    import qianfan
     chat_comp = qianfan.ChatCompletion()
     # 指定特定模型
     resp = chat_comp.do(model="ERNIE-Speed-128k", messages=[{

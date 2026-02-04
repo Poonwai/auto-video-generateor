@@ -1,0 +1,397 @@
+{
+  "timestamp": "2026-02-04T14:19:28.557522",
+  "base_url": "http://38.165.40.233:38000",
+  "total_models": 65,
+  "models": [
+    {
+      "id": "gemini-2.5-flash-image-landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX"
+    },
+    {
+      "id": "gemini-2.5-flash-image-portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX"
+    },
+    {
+      "id": "gemini-3.0-pro-image-landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-square",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-four-three",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-three-four",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-landscape-2k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-portrait-2k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-square-2k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-four-three-2k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-three-four-2k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-landscape-4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-portrait-4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-square-4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-four-three-4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "gemini-3.0-pro-image-three-four-4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - GEM_PIX_2"
+    },
+    {
+      "id": "imagen-4.0-generate-preview-landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - IMAGEN_3_5"
+    },
+    {
+      "id": "imagen-4.0-generate-preview-portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Image generation - IMAGEN_3_5"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_portrait"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast"
+    },
+    {
+      "id": "veo_2_1_fast_d_15_t2v_portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_2_1_fast_d_15_t2v"
+    },
+    {
+      "id": "veo_2_1_fast_d_15_t2v_landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_2_1_fast_d_15_t2v"
+    },
+    {
+      "id": "veo_2_0_t2v_portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_2_0_t2v"
+    },
+    {
+      "id": "veo_2_0_t2v_landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_2_0_t2v"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_portrait_ultra",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_portrait_ultra"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_ultra",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_ultra"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_portrait_ultra_relaxed",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_portrait_ultra_relaxed"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_ultra_relaxed",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_ultra_relaxed"
+    },
+    {
+      "id": "veo_3_1_t2v_portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_portrait"
+    },
+    {
+      "id": "veo_3_1_t2v_landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_portrait_fl",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_portrait_fl"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_fl",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_fl"
+    },
+    {
+      "id": "veo_2_1_fast_d_15_i2v_portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_2_1_fast_d_15_i2v"
+    },
+    {
+      "id": "veo_2_1_fast_d_15_i2v_landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_2_1_fast_d_15_i2v"
+    },
+    {
+      "id": "veo_2_0_i2v_portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_2_0_i2v"
+    },
+    {
+      "id": "veo_2_0_i2v_landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_2_0_i2v"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_portrait_ultra_fl",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_portrait_ultra_fl"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_ultra_fl",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_ultra_fl"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_portrait_ultra_relaxed",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_portrait_ultra_relaxed"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_ultra_relaxed",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_ultra_relaxed"
+    },
+    {
+      "id": "veo_3_1_i2v_s_portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s"
+    },
+    {
+      "id": "veo_3_1_i2v_s_landscape",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s"
+    },
+    {
+      "id": "veo_3_1_r2v_fast_portrait",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast_portrait"
+    },
+    {
+      "id": "veo_3_1_r2v_fast",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast"
+    },
+    {
+      "id": "veo_3_1_r2v_fast_portrait_ultra",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast_portrait_ultra"
+    },
+    {
+      "id": "veo_3_1_r2v_fast_ultra",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast_ultra"
+    },
+    {
+      "id": "veo_3_1_r2v_fast_portrait_ultra_relaxed",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast_portrait_ultra_relaxed"
+    },
+    {
+      "id": "veo_3_1_r2v_fast_ultra_relaxed",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast_ultra_relaxed"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_portrait_4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_portrait"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_portrait_ultra_4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_portrait_ultra"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_ultra_4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_ultra"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_portrait_1080p",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_portrait"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_1080p",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_portrait_ultra_1080p",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_portrait_ultra"
+    },
+    {
+      "id": "veo_3_1_t2v_fast_ultra_1080p",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_t2v_fast_ultra"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_portrait_ultra_fl_4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_portrait_ultra_fl"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_ultra_fl_4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_ultra_fl"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_portrait_ultra_fl_1080p",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_portrait_ultra_fl"
+    },
+    {
+      "id": "veo_3_1_i2v_s_fast_ultra_fl_1080p",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_i2v_s_fast_ultra_fl"
+    },
+    {
+      "id": "veo_3_1_r2v_fast_portrait_ultra_4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast_portrait_ultra"
+    },
+    {
+      "id": "veo_3_1_r2v_fast_ultra_4k",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast_ultra"
+    },
+    {
+      "id": "veo_3_1_r2v_fast_portrait_ultra_1080p",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast_portrait_ultra"
+    },
+    {
+      "id": "veo_3_1_r2v_fast_ultra_1080p",
+      "object": "model",
+      "owned_by": "flow2api",
+      "description": "Video generation - veo_3_1_r2v_fast_ultra"
+    }
+  ]
+}

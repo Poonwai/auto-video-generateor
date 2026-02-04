@@ -17,8 +17,6 @@ from moviepy.editor import *
 from PIL import Image, ImageDraw, ImageFont
 import tqdm
 
-import qianfan
-
 # 自行在环境变量设置千帆的参数
 # os.environ["QIANFAN_ACCESS_KEY"] = "ALTAKc5yYaLe5QS***********"
 # os.environ["QIANFAN_SECRET_KEY"] = "eb058f32d47a4c5*****************"
@@ -39,6 +37,7 @@ tts_engine = pyttsx3.init()
 # 示例故事文本
 def generate_story(prompt, story_file=f'{_save_dir}/story.txt'):
     # story = "从前有一个农夫，每天辛勤地在田里耕作。一天，他在田里看到一只兔子撞到树桩上死了。农夫非常高兴，把兔子带回家美餐了一顿。从那以后，他每天都守在树桩旁，希望再捡到撞死的兔子。结果，他再也没有捡到兔子，田里的庄稼也荒废了。" if theme == "守株待兔" else f"这是一个关于{theme}的故事。"
+    import qianfan
     chat_comp = qianfan.ChatCompletion()
     prompt = f"请根据正文内容生成故事，要求内容丰富，文字限制在200字以内。正文内容：{prompt}"
     # 指定特定模型
@@ -135,6 +134,7 @@ def text2image(prompt, topic):
     :param prompt:
     :return:
     """
+    import qianfan
     t2i = qianfan.Text2Image()
     # 文心一格（微调后）
     # resp = t2i.do(prompt="A Ragdoll cat with a bowtie.", with_decode="base64",endpoint="your_custom_endpoint")
